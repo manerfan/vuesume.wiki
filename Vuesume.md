@@ -1,5 +1,3 @@
-# Vuesume
-
 ![preview](https://raw.githubusercontent.com/manerfan/vuesume/master/preview.png)
 
 vue resume/cv template
