@@ -1,10 +1,24 @@
-![preview](https://raw.githubusercontent.com/manerfan/vuesume/master/preview.png)
+![preview](https://raw.githubusercontent.com/manerfan/vuesume/master/documentation/preview.png)
 
 
 
-基于vue实现的 个人主页 模板
+基于vue实现的 **个人主页** 模板
 
-点击查看 → [效果预览](https://cv.manerfan.com)
+👉[在线预览](https://cv.manerfan.com)👈
+
+
+
+> 支持：
+>
+> - 屏幕自适应
+> - Banner模块
+> - 关于模块
+> - 履历模块
+> - 博客模块（RSS订阅）
+> - 菜单浮层（小屏）
+> - json文件配置（修改模块内容，模块顺序）
+> - 纯前端工程
+> - 可扩展（自定义模块）
 
 
 
