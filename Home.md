@@ -17,7 +17,7 @@
 - 纯前端工程
 - 可扩展（自定义模块）
 
-## [教程](https://github.com/manerfan/vuesume/wiki)
+## 教程
 
 [简介](https://github.com/manerfan/vuesume/wiki)  
 
